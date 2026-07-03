@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Healthcare Appointment & Follow-up Manager
 
 A full-stack healthcare appointment management platform with role-based portals for **Patients**, **Doctors**, and **Admins**. Features AI-powered symptom analysis, post-visit summaries, email notifications, Google Calendar integration, and automated medication reminders.
@@ -398,3 +399,7 @@ Notifications are designed for reliability:
 4. **Graceful Degradation:** Email failures do not block the booking flow. The appointment is created regardless, and the notification is queued for retry.
 5. **Audit Trail:** All notifications (sent, failed, retried) remain in the database with timestamps, providing a complete audit trail for troubleshooting.
 6. **Fallback:** When email/calendar services are not configured, the system logs a warning and continues without interruption, returning relevant warnings in the API response.
+=======
+# Healthcare-Appointment-and-Follow-up-Manager
+A clinic needs more than basic booking form. Patients want to share symptoms in advance and get reminders, doctors wants quick summary before every visit
+>>>>>>> e0bfabc369369ef742a1b8ae80526370a7338ac8
